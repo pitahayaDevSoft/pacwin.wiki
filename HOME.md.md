@@ -49,4 +49,4 @@ Windows package management is fragmented. Users often have to remember different
 > `pacwin` automatically uses parallel Runspaces (PS 5.1) or `ForEach-Object -Parallel` (PS 7) to keep your CPU overhead low during aggregate searches.
 
 ---
-**Next:** [Installation Guide](02-INSTALLATION.md)
+**Next:** [Installation Guide](INSTALLATION.md)
