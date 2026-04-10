@@ -67,4 +67,4 @@ PS> pacwin update vlc
 `pacwin` will silently check outdated packages (`pacwin -Qu -Silent`) to find which manager owns `vlc` and requires the update, then executes the target upgrade automatically.
 
 ---
-**Next:** [Troubleshooting](TROUBLESHOOTING.md)
+**Next:** [Troubleshooting](Home.md)
