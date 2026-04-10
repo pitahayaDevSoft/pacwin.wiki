@@ -47,4 +47,4 @@ No. Package managers do not share local state. If you installed Git via `winget`
 No. Both searching and updating require an active internet connection to download upstream manifest definitions and installer binaries.
 
 ---
-**Back to:** [Home](HOME.md)
+**Back to:** [Home](Home)
