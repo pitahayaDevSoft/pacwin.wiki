@@ -93,4 +93,4 @@ PS> pacwin uninstall vlc -Manager winget
 > Always verify the exact package ID before uninstalling, especially with `winget`, as it loosely matches substrings natively.
 
 ---
-**Next:** [Usage Patterns](3_USAGE_PATTERNS.md)
+**Next:** [Usage Patterns](USAGE_PATTERNS.md)
